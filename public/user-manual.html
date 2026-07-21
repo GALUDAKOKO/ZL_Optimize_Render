@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการใช้งาน - ZL Optimize</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --primary-dark: #2563eb;
+            --secondary: #f8fafc;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --success: #10b981;
+            --warning: #f59e0b;
+        }
+        body {
+            font-family: 'Kanit', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f1f5f9;
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 600;
+        }
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: -2rem auto 2rem auto;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 0.5rem;
+            margin-top: 2.5rem;
+        }
+        h3 {
+            color: #334155;
+            margin-top: 1.5rem;
+        }
+        .step {
+            display: flex;
+            margin-bottom: 1.5rem;
+            align-items: flex-start;
+            background: var(--secondary);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+        .step-number {
+            background: var(--primary);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-right: 1.5rem;
+            margin-top: 2px;
+        }
+        .step-content {
+            flex: 1;
+        }
+        .step-content h4 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.1rem;
+            color: #0f172a;
+        }
+        .step-content p {
+            margin: 0;
+            color: #475569;
+        }
+        .badge {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-right: 0.5rem;
+            background: #e0e7ff;
+            color: #4338ca;
+        }
+        .badge.success { background: #d1fae5; color: #047857; }
+        .badge.warning { background: #fef3c7; color: #b45309; }
+        .highlight {
+            background: #fef9c3;
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+        img.mock {
+            width: 100%;
+            height: auto;
+            background: #e2e8f0;
+            border-radius: 6px;
+            margin-top: 1rem;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>คู่มือการใช้งาน ZL Optimize</h1>
+    <p>ระบบคำนวณการตัดวัสดุอัจฉริยะ (1D, 2D และ True Shape)</p>
+</header>
+
+<div class="container">
+    <p>ยินดีต้อนรับสู่คู่มือการใช้งาน <strong>ZL Optimize</strong> ซอฟต์แวร์ที่ออกแบบมาเพื่อช่วยให้โรงงานของคุณลดเศษวัสดุเหลือทิ้ง (Waste) ประหยัดต้นทุน และเชื่อมต่อกับเครื่องจักร CNC ได้อย่างสมบูรณ์แบบ</p>
+
+    <h2>⚙️ 1. การตั้งค่าระบบ (Settings)</h2>
+    <p>ก่อนเริ่มต้นใช้งาน ควรตั้งค่าพื้นฐานของการตัดในเมนู <strong>Settings</strong>:</p>
+    <ul>
+        <li><strong>Kerf (รอยเลื่อย):</strong> กำหนดความหนาของใบเลื่อย (เช่น 3 มม.) ระบบจะหักลบพื้นที่นี้ให้ตอนตัดจริง</li>
+        <li><strong>Offcut Rules (กฎการเก็บเศษ):</strong> ตั้งค่าขนาดขั้นต่ำของเศษไม้/เหล็ก หากเศษที่เหลือมีขนาดใหญ่กว่าที่กำหนด ระบบจะตีเป็น <strong>Reusable Offcut</strong> และนำกลับเข้าคลังสินค้าอัตโนมัติให้ครับ</li>
+    </ul>
+
+    <h2>📦 2. การจัดการวัสดุและคลังสินค้า (Inventory)</h2>
+    <p>ระบบแบ่งการจัดการวัสดุออกเป็น 2 ชั้น คือ ชนิดวัสดุ (Material) และ สต็อกจริง (Stock)</p>
+    
+    <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+            <h4>สร้าง Material (ชนิดวัสดุ)</h4>
+            <p>ไปที่เมนู <strong>Materials</strong> กดสร้างชนิดวัสดุ เลือกว่าเป็นงาน 1D (ความยาว), 2D (กว้างxยาว) หรือ True Shape จากนั้นตั้งชื่อ เช่น "ไม้อัด 15mm"</p>
+        </div>
+    </div>
+    
+    <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+            <h4>เติม Stock (แผ่นไม้/เหล็กเส้นที่มีจริง)</h4>
+            <p>ในหน้า Material นั้นๆ ให้กดเติม <strong>Stock</strong> โดยระบุขนาดแผ่น (กว้างxยาว), จำนวนที่มีในคลัง, และ <span class="highlight">ราคาต้นทุน (Cost)</span> เพื่อให้ระบบคำนวณงบประมาณได้ในภายหลัง</p>
+        </div>
+    </div>
+
+    <h2>📂 3. การสร้างโปรเจคและใบสั่งงาน (Projects)</h2>
+    
+    <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+            <h4>สร้าง Project</h4>
+            <p>ไปที่เมนู <strong>Projects</strong> กรอกชื่อโปรเจค, ชื่อลูกค้า (Customer), และวันกำหนดส่งงาน (Due Date)</p>
+        </div>
+    </div>
+
+    <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+            <h4>เพิ่มชิ้นงานที่ต้องการตัด (Parts)</h4>
+            <p>คลิกเปิดโปรเจค คุณสามารถเพิ่มชิ้นงานได้ 2 แบบ:</p>
+            <ul>
+                <li><strong>Manual:</strong> กรอกขนาด กว้าง x ยาว และจำนวนชิ้นลงในฟอร์ม</li>
+                <li><strong>Excel Import:</strong> อัปโหลดไฟล์ Excel (.xlsx) ที่มีรายการชิ้นงานนับร้อยชิ้นได้ในคลิกเดียว</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>🧠 4. การประมวลผลจัดเรียง (Optimization & Nesting)</h2>
+    <p>เมื่อใส่ชิ้นงานครบแล้ว คุณสามารถเลือกสั่งให้ระบบทำงานได้ตามประเภทของงาน:</p>
+
+    <h3>วิธีที่ 1: งานตัดตรง 1D / 2D (สี่เหลี่ยม)</h3>
+    <ul>
+        <li>กดปุ่ม <span class="highlight">Optimize Layouts</span> เพื่อให้ระบบคำนวณการจัดเรียงบนแผ่นไม้/เหล็ก</li>
+        <li>ระบบจะแสดงแผนภาพการตัด (Cutting Plan) ว่าแต่ละแผ่นต้องตัดอย่างไรให้เสียเศษน้อยที่สุด</li>
+    </ul>
+
+    <h3>วิธีที่ 2: งานทรงอิสระ True Shape (SVG)</h3>
+    <ul>
+        <li>เลื่อนลงมาด้านล่าง กดปุ่ม <span class="highlight">Upload SVG for Nesting</span></li>
+        <li>อัปโหลดไฟล์ลายเส้น (SVG) ของคุณ ระบบจะพยายามยัดรูปทรงเหล่านั้นลงในแผ่นไม้ให้คุ้มค่าพื้นที่มากที่สุด</li>
+    </ul>
+
+    <h2>✅ 5. การตัดสต็อกและดูสรุปต้นทุน (Analytics)</h2>
+    <div class="step">
+        <div class="step-number">!</div>
+        <div class="step-content">
+            <h4>Confirm & Deduct Stock (ยืนยันการผลิต)</h4>
+            <p>เมื่อคุณพอใจกับแผนภาพการตัดแล้ว ให้กดปุ่ม <strong>Confirm & Deduct Stock</strong> (สีเขียว) สิ่งที่จะเกิดขึ้นคือ:</p>
+            <ol>
+                <li>ระบบจะหักจำนวนแผ่นไม้เต็มๆ ออกจากคลัง (Inventory)</li>
+                <li>ระบบจะเอาเศษไม้ที่เหลือ (ที่ใหญ่พอตามตั้งค่าไว้) <strong>ใส่กลับเข้าไปในคลัง</strong> อัตโนมัติเป็นชิ้นใหม่!</li>
+                <li>ระบบจะขึ้นหน้า <strong>📊 Cost & Yield Analytics</strong> สรุปให้ดูว่าใช้ไม้กี่แผ่น, Yield กี่ %, และคิดเป็นเศษทิ้งกี่ %</li>
+            </ol>
+        </div>
+    </div>
+
+    <h2>🖨️ 6. การพริ้นต์และส่งออกเครื่องจักร CNC</h2>
+    <p>หลังจากยืนยันโปรเจคแล้ว คุณสามารถดึงข้อมูลไปทำงานต่อได้ 3 รูปแบบ:</p>
+
+    <div class="step">
+        <div class="step-content">
+            <h4>📄 1. Print Job Order (ใบสั่งงานช่าง)</h4>
+            <p>กดปุ่มนี้เพื่อพริ้นต์ใบสั่งงานหน้า A4 สวยงาม จะมีชื่อลูกค้า วันกำหนดส่ง และตารางรายการชิ้นงานพร้อมช่องให้ช่างติ๊กเครื่องหมายถูก (✓) ช่างถือใบนี้ใบเดียวเดินเข้าหน้างานได้เลย</p>
+        </div>
+    </div>
+
+    <div class="step">
+        <div class="step-content">
+            <h4>🏷️ 2. Print Barcode Labels (สติ๊กเกอร์ติดชิ้นงาน)</h4>
+            <p>กดปุ่ม Print Labels เพื่อพริ้นต์สติ๊กเกอร์ที่มี <strong>บาร์โค้ด, ขนาดชิ้นงาน, และชื่อโปรเจค</strong> เอาไว้แปะบนชิ้นงานแต่ละชิ้นที่ตัดเสร็จแล้ว เพื่อป้องกันการสับสน</p>
+        </div>
+    </div>
+
+    <div class="step">
+        <div class="step-content">
+            <h4>📥 3. Export DXF (ส่งไฟล์เข้า CNC)</h4>
+            <p>ในหน้า Optimization Result จะมีปุ่ม <strong>Export DXF</strong> ส้มๆ พอกดปุ๊บ ระบบจะโหลดไฟล์ <code>.dxf</code> ลงเครื่องคอมพิวเตอร์ของคุณ คุณสามารถเอาไฟล์นี้ไปเสียบใส่เครื่องจักร CNC Router หรือ Laser Cut เพื่อให้เครื่องวิ่งตัดตามลายเส้นได้อัตโนมัติ ไม่ต้องวาดใหม่!</p>
+        </div>
+    </div>
+
+    <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 3rem 0;">
+
+    <h2 style="text-align: center; border: none; margin-bottom: 0;">🎉 ขอให้สนุกกับการเพิ่มประสิทธิภาพครับ!</h2>
+</div>
+
+<footer>
+    &copy; 2026 ZL Optimize - Smart Cutting Software
+</footer>
+
+</body>
+</html>

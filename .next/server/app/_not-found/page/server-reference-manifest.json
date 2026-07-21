@@ -1,0 +1,17 @@
+{
+  "node": {
+    "40a7d7f044a637e51d0255d977a07c12185284728d": {
+      "workers": {
+        "app/_not-found/page": {
+          "moduleId": 25361,
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "setLanguage",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}

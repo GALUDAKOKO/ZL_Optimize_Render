@@ -1,0 +1,245 @@
+{
+  "node": {
+    "40a7d7f044a637e51d0255d977a07c12185284728d": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "setLanguage",
+      "filename": "app/actions.ts"
+    },
+    "40514d5747f33b50a3a8bcbed6d4c5d5cf1207a4bd": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_1",
+          "filename": "app/projects/[id]/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_1",
+      "filename": "app/projects/[id]/page.tsx"
+    },
+    "40de64a5e0c3b23e74706ce5e493d43e244a1397e0": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "app/projects/[id]/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "app/projects/[id]/page.tsx"
+    },
+    "409a6b99ae3f37d859891d7a278018dc91bf2909b8": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "createPart",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "createPart",
+      "filename": "app/actions.ts"
+    },
+    "60b5bfa105e1c448b744fcb0b1a3b851bcc3bf427e": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "bulkCreateParts",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "bulkCreateParts",
+      "filename": "app/actions.ts"
+    },
+    "0053a1a077490a3cfeaf3c66000c0855656e5ee886": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "getSettings",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "getSettings",
+      "filename": "app/actions.ts"
+    },
+    "401cb1c94a895905f60527810fe5f29430e99e1b41": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "cloneProject",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "cloneProject",
+      "filename": "app/actions.ts"
+    },
+    "402d9e1369078ceeca144f69f4afa4e680574c99ff": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "createProject",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "createProject",
+      "filename": "app/actions.ts"
+    },
+    "403ac5a31c1ec3841e3bd023f3df959fb55daea71b": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "deleteStock",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "deleteStock",
+      "filename": "app/actions.ts"
+    },
+    "4054488f4a642e9286c5e1ad72caed448142add478": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "createMaterial",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "createMaterial",
+      "filename": "app/actions.ts"
+    },
+    "405ab5e1b491280fc7106deaf59e5fa46a1affc977": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "deleteProject",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "deleteProject",
+      "filename": "app/actions.ts"
+    },
+    "4065bdf0602646f109a9cda74c254dcdcd23423489": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "deletePart",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "deletePart",
+      "filename": "app/actions.ts"
+    },
+    "4086871489e52d4789dc40185979d30cd6a250906f": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "updateSettings",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "updateSettings",
+      "filename": "app/actions.ts"
+    },
+    "40af877fa78cc316677954d95961fd5060a00f9a06": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "createStock",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "createStock",
+      "filename": "app/actions.ts"
+    },
+    "40ddfa07fe2025290782df45b13507e762f1394263": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "bulkCreateStocks",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "bulkCreateStocks",
+      "filename": "app/actions.ts"
+    },
+    "40e38e4244ea0db37d86239e9d8a8f43721de01f04": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "bulkCreateMaterials",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "bulkCreateMaterials",
+      "filename": "app/actions.ts"
+    },
+    "40f37a32336c6736c4c5ae695b8d7aab1c959f25c9": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "deleteMaterial",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "deleteMaterial",
+      "filename": "app/actions.ts"
+    },
+    "6024934c3bcc573a18ae6894b8044da111212c3aa3": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "updatePart",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "updatePart",
+      "filename": "app/actions.ts"
+    },
+    "604feccaf0e5d2d26f0c635e72dcdd7fd4e0a83066": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "updateStock",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "updateStock",
+      "filename": "app/actions.ts"
+    },
+    "6061388fcf262e3a1b78064eed0a929e70873354c0": {
+      "workers": {
+        "app/projects/[id]/page": {
+          "moduleId": 75840,
+          "async": false,
+          "exportedName": "confirmOptimization",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "confirmOptimization",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}

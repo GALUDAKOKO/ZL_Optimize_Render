@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/export-dxf/route": "/api/export-dxf",
+  "/materials/[id]/edit/page": "/materials/[id]/edit",
+  "/materials/page": "/materials",
+  "/page": "/",
+  "/parts/[id]/edit/page": "/parts/[id]/edit",
+  "/projects/[id]/edit/page": "/projects/[id]/edit",
+  "/projects/[id]/job-order/page": "/projects/[id]/job-order",
+  "/projects/[id]/labels/page": "/projects/[id]/labels",
+  "/projects/[id]/nesting/page": "/projects/[id]/nesting",
+  "/projects/[id]/nesting/print/page": "/projects/[id]/nesting/print",
+  "/projects/[id]/optimize/page": "/projects/[id]/optimize",
+  "/projects/[id]/page": "/projects/[id]",
+  "/projects/page": "/projects",
+  "/settings/page": "/settings",
+  "/stocks/[id]/edit/page": "/stocks/[id]/edit"
+}

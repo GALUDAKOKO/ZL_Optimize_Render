@@ -1,0 +1,20 @@
+{ 
+  "name": "zl-optimize-demo", 
+  "version": "1.0.0", 
+  "scripts": { 
+    "build": "npm install && prisma generate", 
+    "start": "npx prisma db push --accept-data-loss && node server.js" 
+  }, 
+  "dependencies": { 
+    "@prisma/client": "^5.0.0", 
+    "any-nest": "^1.0.3", 
+    "json-nest": "^1.0.4", 
+    "makerjs": "^0.19.2", 
+    "next": "^16.2.10", 
+    "prisma": "^5.0.0", 
+    "react": "^19.2.7", 
+    "react-barcode": "^1.6.1", 
+    "react-dom": "^19.2.7", 
+    "xlsx": "^0.18.5" 
+  } 
+} 

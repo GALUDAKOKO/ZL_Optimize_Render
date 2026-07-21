@@ -1,0 +1,29 @@
+{
+  "node": {
+    "40a7d7f044a637e51d0255d977a07c12185284728d": {
+      "workers": {
+        "app/projects/[id]/edit/page": {
+          "moduleId": 54926,
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "setLanguage",
+      "filename": "app/actions.ts"
+    },
+    "606b72cd7902acd049d1ec83ba6456e20048e471bd": {
+      "workers": {
+        "app/projects/[id]/edit/page": {
+          "moduleId": 54926,
+          "async": false,
+          "exportedName": "$$RSC_SERVER_ACTION_0",
+          "filename": "app/projects/[id]/edit/page.tsx"
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "app/projects/[id]/edit/page.tsx"
+    }
+  },
+  "edge": {}
+}

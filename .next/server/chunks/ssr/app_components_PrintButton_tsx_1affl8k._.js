@@ -1,0 +1,3 @@
+module.exports=[28828,a=>{"use strict";var b=a.i(87924);a.s(["default",0,function(){return(0,b.jsx)("button",{onClick:()=>window.print(),className:"btn-secondary no-print",style:{display:"flex",alignItems:"center",gap:"0.5rem",background:"#fff",border:"1px solid #e2e8f0",padding:"0.5rem 1rem",borderRadius:"6px",cursor:"pointer",fontSize:"0.95rem"},children:"🖨️ Export PDF (A4) / Print"})}])}];
+
+//# sourceMappingURL=app_components_PrintButton_tsx_1affl8k._.js.map

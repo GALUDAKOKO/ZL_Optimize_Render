@@ -1,0 +1,19 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/export-dxf/route": "app/api/export-dxf/route.js",
+  "/materials/[id]/edit/page": "app/materials/[id]/edit/page.js",
+  "/materials/page": "app/materials/page.js",
+  "/page": "app/page.js",
+  "/parts/[id]/edit/page": "app/parts/[id]/edit/page.js",
+  "/projects/[id]/edit/page": "app/projects/[id]/edit/page.js",
+  "/projects/[id]/job-order/page": "app/projects/[id]/job-order/page.js",
+  "/projects/[id]/labels/page": "app/projects/[id]/labels/page.js",
+  "/projects/[id]/nesting/page": "app/projects/[id]/nesting/page.js",
+  "/projects/[id]/nesting/print/page": "app/projects/[id]/nesting/print/page.js",
+  "/projects/[id]/optimize/page": "app/projects/[id]/optimize/page.js",
+  "/projects/[id]/page": "app/projects/[id]/page.js",
+  "/projects/page": "app/projects/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/stocks/[id]/edit/page": "app/stocks/[id]/edit/page.js"
+}

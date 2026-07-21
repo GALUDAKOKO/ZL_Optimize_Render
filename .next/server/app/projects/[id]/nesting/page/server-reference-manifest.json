@@ -1,0 +1,29 @@
+{
+  "node": {
+    "40a7d7f044a637e51d0255d977a07c12185284728d": {
+      "workers": {
+        "app/projects/[id]/nesting/page": {
+          "moduleId": 92140,
+          "async": false,
+          "exportedName": "setLanguage",
+          "filename": "app/actions.ts"
+        }
+      },
+      "exportedName": "setLanguage",
+      "filename": "app/actions.ts"
+    },
+    "78ecb2a78909f6705007afa0d974e7c54f7c8ad6d5": {
+      "workers": {
+        "app/projects/[id]/nesting/page": {
+          "moduleId": 92140,
+          "async": false,
+          "exportedName": "confirmTrueShapeNesting",
+          "filename": "app/projects/[id]/nesting/actions.ts"
+        }
+      },
+      "exportedName": "confirmTrueShapeNesting",
+      "filename": "app/projects/[id]/nesting/actions.ts"
+    }
+  },
+  "edge": {}
+}
